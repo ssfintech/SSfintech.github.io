@@ -3,6 +3,6 @@
       "target": {
         "namespace": "android_app",
         "package_name": "com.ssfintech.losttemple",
-        "sha256_cert_fingerprints": ["D3:35:35:16:72:29:1F:12:98:B9:11:4D:E4:0D:04:E8:49:99:48:9B:B0:D0:1D:2B:CD:CD:D5:BC:17:CB:8B:84"]
+        "sha256_cert_fingerprints": ["07:7C:A5:23:86:5D:FB:16:75:21:CF:CC:53:AA:05:F8:62:7A:82:04:8A:02:C7:F2:58:47:A7:E3:17:57:D4:A8"]
       }
     }]
